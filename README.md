@@ -31,7 +31,6 @@ The dashboard helps stakeholders:
 ### Monthly Sales Trend
 
 ![Monthly Sales Trend](Screenshots/monthly_sales_trend.png)
-
 ---
 
 ## ✨ Features
